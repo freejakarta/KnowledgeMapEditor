@@ -1,0 +1,50 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Основні кольори фону -->
+    <Color x:Key="BackgroundColor">#F5F7FA</Color>
+    <Color x:Key="SurfaceColor">#FFFFFF</Color>
+    <Color x:Key="SidebarColor">#FAFBFC</Color>
+    <Color x:Key="CanvasBgColor">#FDFDFD</Color>
+
+    <!-- Текст -->
+    <Color x:Key="TextPrimaryColor">#1F2D3D</Color>
+    <Color x:Key="TextSecondaryColor">#6B7785</Color>
+    <Color x:Key="TextOnPrimaryColor">#FFFFFF</Color>
+
+    <!-- Акценти -->
+    <Color x:Key="PrimaryColor">#3B82F6</Color>
+    <Color x:Key="PrimaryHoverColor">#2563EB</Color>
+    <Color x:Key="BorderColor">#E2E8F0</Color>
+
+    <!-- Кольори категорій вузлів -->
+    <Color x:Key="ConceptColor">#3B82F6</Color>
+    <Color x:Key="TermColor">#10B981</Color>
+    <Color x:Key="QuestionColor">#F59E0B</Color>
+    <Color x:Key="TaskColor">#EF4444</Color>
+    <Color x:Key="NoteColor">#64748B</Color>
+
+    <!-- Кольори зв'язків -->
+    <Color x:Key="ConnectionColor">#64748B</Color>
+    <Color x:Key="SelectedColor">#6366F1</Color>
+
+    <!-- Pensil-кольори -->
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}"/>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource SurfaceColor}"/>
+    <SolidColorBrush x:Key="SidebarBrush" Color="{StaticResource SidebarColor}"/>
+    <SolidColorBrush x:Key="CanvasBgBrush" Color="{StaticResource CanvasBgColor}"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="{StaticResource TextPrimaryColor}"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="{StaticResource TextSecondaryColor}"/>
+    <SolidColorBrush x:Key="TextOnPrimaryBrush" Color="{StaticResource TextOnPrimaryColor}"/>
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
+    <SolidColorBrush x:Key="PrimaryHoverBrush" Color="{StaticResource PrimaryHoverColor}"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}"/>
+    <SolidColorBrush x:Key="ConceptBrush" Color="{StaticResource ConceptColor}"/>
+    <SolidColorBrush x:Key="TermBrush" Color="{StaticResource TermColor}"/>
+    <SolidColorBrush x:Key="QuestionBrush" Color="{StaticResource QuestionColor}"/>
+    <SolidColorBrush x:Key="TaskBrush" Color="{StaticResource TaskColor}"/>
+    <SolidColorBrush x:Key="NoteBrush" Color="{StaticResource NoteColor}"/>
+    <SolidColorBrush x:Key="ConnectionBrush" Color="{StaticResource ConnectionColor}"/>
+    <SolidColorBrush x:Key="SelectedBrush" Color="{StaticResource SelectedColor}"/>
+
+</ResourceDictionary>
